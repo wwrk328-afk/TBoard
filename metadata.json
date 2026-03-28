@@ -1,0 +1,5 @@
+{
+  "name": "Obsidian Pulse",
+  "description": "Multi-timeframe market trend dashboard with real-time Google Sheets integration.",
+  "requestFramePermissions": []
+}
